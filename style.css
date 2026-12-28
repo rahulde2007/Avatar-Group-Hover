@@ -1,6 +1,6 @@
 :root {
   --text: #f5f5f5;
-  --stage-bg: #000000;
+  --stage-bg: #141414;
   --stage-fg: #ffffff;
   --stage-muted: #a3a3a3;
   --stage-border: rgba(255, 255, 255, 0.16);
@@ -20,7 +20,7 @@
 
 html[data-theme="dark"] {
   --text: #f5f5f5;
-  --stage-bg: #000000;
+  --stage-bg: #141414;
   --stage-fg: #ffffff;
   --stage-muted: #a3a3a3;
   --stage-border: rgba(255, 255, 255, 0.16);
@@ -39,8 +39,8 @@ body {
 
 /* The library card, at its size: the stage of the card on library.html. */
 :where(.card), :where(.card) *, :where(.card) *::before, :where(.card) *::after { box-sizing: border-box; margin: 0; padding: 0; }
-.card { position: relative; width: 296px; height: 260px; color: var(--text); font-family: var(--font-sans); }
-.card > .card-stage { inset: 0; width: auto; height: auto; max-width: none; border-radius: 0; }
+.card { position: relative; width: min(296px, calc(100vw - 32px)); height: 260px; color: var(--text); font-family: var(--font-sans); }
+.card > .card-stage { inset: 0; width: auto; height: auto; max-width: none; border-radius: 16px; }
 .card > .card-stage::after { content: none; }
 
 .card-stage {
